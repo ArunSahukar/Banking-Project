@@ -1,0 +1,10 @@
+export { BasePage } from './BasePage.js';
+export { HomePage } from './HomePage.js';
+export { AccountOpeningPage } from './AccountOpeningPage.js';
+export { InternetBankingRegistrationPage } from './InternetBankingRegistrationPage.js';
+export { CustomerLoginPage } from './CustomerLoginPage.js';
+export { StaffLoginPage } from './StaffLoginPage.js';
+export { StaffHomePage } from './StaffHomePage.js';
+export { DebitCardApplicationPage } from './DebitCardApplicationPage.js';
+export { DeleteCustomerPage } from './DeleteCustomerPage.js';
+export { ViewCustomerByAccountPage } from './ViewCustomerByAccountPage.js';

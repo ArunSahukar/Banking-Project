@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Test User",
+    "gender": "Male",
+    "mobile": "9999999999",
+    "email": "testuser@example.com",
+    "landline": "1234567890",
+    "dob": "1990-01-01",
+    "pan_no": "ABCDE1234F",
+    "citizenship": "C1234567",
+    "homeaddrs": "123 Main Street",
+    "officeaddrs": "456 Office Road",
+    "country": "US",
+    "state": "California",
+    "city": "Los Angeles",
+    "pin": "90001",
+    "arealoc": "Central",
+    "nominee_name": "Nominee One",
+    "nominee_ac_no": "210002",
+    "acctype": "Saving",
+    "dbtcard": "4111111111111111",
+    "dbtpin": "1234",
+    "last_trans": "100",
+    "password": "Test@1234"
+  }
+]
